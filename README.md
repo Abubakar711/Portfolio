@@ -1,14 +1,24 @@
-# Portfolio Responsive Complete
-## [Watch it on youtube](https://youtu.be/AKNvTxWOdKw)
-### Portfolio Responsive Complete
+# Muhammad Abubakar — Portfolio
 
-- Responsive Personal Portfolio Website HTML CSS & JavaScript.
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Personal portfolio of **Muhammad Abubakar**, AI Engineer building LLM applications, AI agents and workflow automation on a .NET + Python backend foundation. Final-year Computer Science student at UET Lahore.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+**Live site:** https://abubakar711.vercel.app
 
-![preview img](/preview.png)
+## About this repo
 
+A single-file, 3D-animated portfolio (`index.html`) showcasing:
+
+- **ConnectHub** — Twilio voice/SMS communication platform
+- **Flowbase** — n8n + OpenAI workflow automation suite
+- **SentriX AI** — AI surveillance platform
+- **CarePulse** — remote patient monitoring automation
+- **Institute Management System** — fees, payroll, timetables, RBAC
+- **SMS Membership Automation** — Zapier / Systeme.io / Twilio
+
+Built with Three.js, GSAP and vanilla JavaScript — no build step. Open `index.html` in a browser or visit the live site.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/abubakarvibe/
+- GitHub: https://github.com/Abubakar711
+- Email: itsbubakar103@gmail.com
