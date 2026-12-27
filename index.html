@@ -149,7 +149,7 @@ grid.innerHTML=PROJECTS.filter(p=>cat==='All'||p.cat===cat).map(p=>{const i=PROJ
 bindTilt();}
 const modal=document.getElementById('modal');
 function openProject(i){const p=PROJECTS[i];let links='';
-if(p.link)links+=`<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">Visit Live Site →</a> `;
+if(p.link)links+=`<a class="btn btn-primary" href="${p.link}" target="_blank" rel="noopener">${p.link.includes('lnkd.in')?'View LinkedIn Post →':'Visit Live Site →'}</a> `;
 if(p.repo)links+=`<a class="btn btn-ghost" href="${p.repo}" target="_blank" rel="noopener">GitHub Repo</a> `;
 links+=`<a class="btn btn-ghost" href="https://wa.me/923319334445?text=${encodeURIComponent('Hi Muhammad, I saw your '+p.title+' project and want something similar.')}" target="_blank" rel="noopener">Build something like this</a>`;
 document.getElementById('modalContent').innerHTML=`<div class="cat" style="color:var(--cyan);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem">${p.cat}</div><h2 style="margin:12px 0">${p.title}</h2><p class="sub">${p.desc}</p><h3 style="margin-top:26px;font-family:'Space Grotesk'">Key features</h3><ul>${p.features.map(f=>`<li>${f}</li>`).join('')}</ul><h3 style="margin-top:26px;font-family:'Space Grotesk'">Technology stack</h3><div class="tags">${p.tech.map(t=>`<span class="tag">${t}</span>`).join('')}</div><div style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap">${links}</div>`;
