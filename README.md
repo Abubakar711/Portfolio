@@ -21,4 +21,4 @@ Built with Three.js, GSAP and vanilla JavaScript — no build step. Open `index.
 
 - LinkedIn: https://www.linkedin.com/in/abubakarvibe/
 - GitHub: https://github.com/Abubakar711
-- Email: itsbubakar103@gmail.com
+- Email: itsabubakar103@gmail.com
